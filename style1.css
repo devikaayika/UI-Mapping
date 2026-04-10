@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 100%;
+    background: #eee;
+    gap: 0.2em;
+}
+
+.header {
+    width: 100%;
+    height: 80px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.header button {
+    border: 2px solid black;
+    padding: 8px;
+    border-radius: 5px;
+    background: black;
+    color: white;
+    transition: all ease-in 0.2s;
+}
+
+.header button:active {
+    scale: 0.9;
+}
+
+.cards-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 0.85em;
+}
+
+.cards-container .card {
+    width: 22%;
+    height: 375px;
+    box-shadow: 0 8px 10px gray;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    gap: 0.85em;
+}
+
+.cards-container .card img {
+    width: 100%;
+    height: 150vh;
+    overflow: hidden;
+    border: none;
+    object-fit: cover;
+}
+
+.cards-container .card p {
+    font-size: 15px;
+    text-align: justify;
+    margin: 10px;
+}
